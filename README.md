@@ -13,6 +13,7 @@ A curated list of free online file conversion and processing tools. All tools li
 - [SetDPI](https://setdpi.com) — Change image DPI without quality loss
 - [Squoosh](https://squoosh.app) — Image compression by Google
 - [TinyPNG](https://tinypng.com) — Smart PNG and JPEG compression
+- [SnapShrink](https://snapshrink-tools.pages.dev) — Free browser-only image tools (255+): batch compress to a target KB, convert WebP/AVIF/JPEG/PNG, resize and crop for Shopify/Discord/Etsy, and strip EXIF/GPS — up to 60 files, no upload, no signup
 
 ## Email Tools
 
